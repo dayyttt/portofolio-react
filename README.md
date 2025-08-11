@@ -1,36 +1,121 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hidayat Syahidin Ambo - Portfolio
 
-## Getting Started
+![Portfolio Screenshot](public/images/portfolio-screenshot.png)
 
-First, run the development server:
+A modern, responsive portfolio website built with Next.js, TypeScript, Tailwind CSS, and Framer Motion. Showcasing my skills, experience, and projects in an interactive and visually appealing way.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🚀 Features
+
+- **Modern UI/UX** with smooth animations and transitions
+- **Fully Responsive** design that works on all devices
+- **Dark/Light Mode** toggle with system preference detection
+- **3D Elements** using Three.js and React Three Fiber
+- **Interactive Project Showcase** with detailed modals
+- **TypeScript** for type safety and better developer experience
+- **Optimized Performance** with code splitting and lazy loading
+
+## 🛠️ Technologies Used
+
+- **Framework**: Next.js 14 (App Router)
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **3D Graphics**: Three.js, React Three Fiber, Drei
+- **Icons**: Lucide React Icons
+- **Form Handling**: React Hook Form
+- **Deployment**: Vercel
+
+## 🏁 Getting Started
+
+### Prerequisites
+
+- Node.js 18.0.0 or later
+- npm or yarn package manager
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/dayyttt/portofolio-react.git
+   cd portofolio-react
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
+
+3. Start the development server:
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   ```
+
+4. Open [http://localhost:3000](http://localhost:3000) in your browser to see the result.
+
+## 📂 Project Structure
+
+```
+my-portfolio/
+├── app/                    # App router pages and layouts
+│   ├── page.tsx            # Home page
+│   └── globals.css         # Global styles
+├── components/             # Reusable components
+│   ├── sections/           # Page sections
+│   │   ├── AboutSection.tsx
+│   │   ├── ContactSection.tsx
+│   │   ├── ExperienceSection.tsx
+│   │   ├── HeroSection.tsx
+│   │   ├── ProjectsSection.tsx
+│   │   └── SkillsSection.tsx
+│   ├── ui/                 # UI components
+│   └── three/              # 3D components
+├── public/                 # Static files
+│   └── images/             # Image assets
+├── styles/                 # Global styles and animations
+└── package.json            # Project dependencies
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎨 Customization
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Update Your Information
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Personal Info**: Update your personal information in the respective section components.
+2. **Projects**: Modify the projects data in the ProjectsSection component.
+3. **Experience**: Update your work experience in the ExperienceSection component.
+4. **Skills**: Customize your skills in the SkillsSection component.
 
-## Learn More
+### Styling
 
-To learn more about Next.js, take a look at the following resources:
+- **Colors**: Edit the Tailwind config in `tailwind.config.js`
+- **Animations**: Adjust animations in the Framer Motion components
+- **Responsive Design**: Use Tailwind's responsive prefixes for different screen sizes
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
+### Vercel (Recommended)
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Push your code to a GitHub repository
+2. Import the repository to Vercel
+3. Configure the build settings (if needed)
+4. Deploy!
+
+### Other Platforms
+
+You can also deploy to other platforms like Netlify, AWS Amplify, or any other static hosting service that supports Next.js.
+
+## 📝 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 🙏 Acknowledgments
+
+- [Next.js Documentation](https://nextjs.org/docs)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Framer Motion](https://www.framer.com/motion/)
+- [Three.js](https://threejs.org/)
+- [Lucide Icons](https://lucide.dev/)
